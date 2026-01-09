@@ -1,0 +1,19 @@
+{
+  "name": "mini-chanting-chat",
+  "version": "1.0.0",
+  "description": "Local network chat for college with organizer controls and image uploads",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "i": "^0.3.7",
+    "multer": "^2.0.2",
+    "socket.io": "^4.7.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
